@@ -9,9 +9,16 @@ classification:
   arxiv: ["math.NT"]
   msc2020: ["11A51", "11B83"]
 sources:
+  - title: "Candidate universal H6 by exact-valuation annuli and monotone band packing"
+    authors: ["John Tripodo"]
+    type: other
+    location: "Private unpublished research note, 13 October 2026; identified in README.md under Proof provenance"
+    relationship: formalizes
   - title: "A coefficient-six bound for the Erdős–Surányi interval product problem"
-    type: original-proof
-    relationship: other
+    authors: ["John Tripodo"]
+    type: paper
+    location: "Companion manuscript draft, 28 November 2026, including its certificate appendix"
+    relationship: background
   - title: "Megjegyzések egy versenyfeladathoz"
     authors: ["Paul Erdős", "János Surányi"]
     location: "https://users.renyi.hu/~p_erdos/1959-07.pdf"
@@ -38,7 +45,7 @@ automation:
   spend_usd: "not tracked"
   notes: "Research, exposition and formalization were AI-assisted under the author's direction."
 fidelity:
-  divergences: "The Lean proof uses a rational tail majorant rather than the exponential route in the written supplement. The cover has the same scope, with arbitrary M bounding the original set."
+  divergences: "The Lean proof uses a rational tail majorant rather than the exponential route in the companion manuscript's certificate appendix. The cover has the same scope, with arbitrary M bounding the original set."
 review:
   status: "self-assessed"
   reviewers: ["Internal AI-assisted source audit"]

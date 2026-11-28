@@ -26,3 +26,16 @@ This is an AI-assisted result under John Tripodo’s direction. No external
 human referee report or Palomar verdict is claimed in this source snapshot.
 The mathematical approach builds on the shifted-hinge and LP framework
 credited in formalization.yaml and the companion paper.
+
+## Proof provenance
+
+The coefficient-six cover was written up on 13 October 2026 in John
+Tripodo’s private, AI-assisted lab note “Candidate universal H6 by exact-valuation annuli and
+monotone band packing” (an unpublished proof candidate), before this Lean
+formalization. Its expanded exposition is the companion manuscript *A
+coefficient-six bound for the Erdős–Surányi interval product problem* (28
+November 2026 draft). The manuscript's certificate appendix, “Numerical
+budget for the annulus proof,” is the written supplement referred to in this
+project. It is an appendix to that manuscript, not an independent earlier
+publication. The November Lean development formalizes the October
+argument, with a different rational tail estimate of the same scope.
