@@ -1,0 +1,54 @@
+version: "v0.4"
+project:
+  name: "A coefficient-six bound for the Erdős–Surányi interval product problem"
+  description: "Unrestricted signed interval product cover with size at most 6n + π(12n), and a universal weighted threshold-six hinge."
+  authors: ["John Tripodo"]
+  responsible_maintainers: ["John Tripodo"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.NT"]
+  msc2020: ["11A51", "11B83"]
+sources:
+  - title: "A coefficient-six bound for the Erdős–Surányi interval product problem"
+    type: original-proof
+    relationship: other
+  - title: "Megjegyzések egy versenyfeladathoz"
+    authors: ["Paul Erdős", "János Surányi"]
+    location: "https://users.renyi.hu/~p_erdos/1959-07.pdf"
+    relationship: background
+  - title: "Explicit upper bounds for the Erdős–Surányi function g(n)"
+    authors: ["H. Chen"]
+    id: "https://doi.org/10.5281/zenodo.22267395"
+    relationship: background
+  - title: "Whole-Cofactor Peeling, Extreme-Point LP Rank Rounding, and Shifted-Interval Hinge Duality for Erdős Problem 708"
+    authors: ["C. Bergström"]
+    id: "https://doi.org/10.5281/zenodo.24342718"
+    relationship: background
+status:
+  scope: "The full cover theorem has no hypotheses beyond positivity, distinctness by the input Finset, and the upper bound M. The unrestricted coefficient-two conjecture is not proved. The weighted hinge is also proved; only the cover is advertised to Comparator."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "OpenAI ChatGPT/Codex"
+      tool_setup: "AI-assisted research and Lean development, exact rational certificate computation, local kernel replays."
+  spend_usd: "not tracked"
+  notes: "Research, exposition and formalization were AI-assisted under the author's direction."
+fidelity:
+  divergences: "The Lean proof uses a rational tail majorant rather than the exponential route in the written supplement. The cover has the same scope, with arbitrary M bounding the original set."
+review:
+  status: "self-assessed"
+  reviewers: ["Internal AI-assisted source audit"]
+  notes: "No independent human referee report is claimed."
+alignment:
+  namespace: "Erdos708"
+  statements:
+    - source: "Covering theorem"
+      lean: "Erdos708.cover_six"
+      module: "Solution"
+      status: "proved"
+      note: "The prime-count term is expressed as a finite count of primes at most 12n."
+acknowledgements: "Lean, Mathlib, and preceding work on shifted-hinge duality for Erdős #708."
