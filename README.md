@@ -5,6 +5,8 @@ interval of M consecutive integers contains a subset of at most
 **6n + π(12n)** integers whose product is divisible by the product of the
 original set. The coefficient-two conjecture is not resolved.
 
+[Companion preprint](https://hexagonmath.org/2611.01306v1) · [Palomar verification](https://palomar-registry.org/entry?id=PALOMAR-2026-11-28-000080&version=1) · [MathWorld reference](https://mathworld.wolfram.com/Erdos-SuranyiIntervalProductProblem.html). MathWorld reports the bound and the Lean proof; the reference is not a peer-review determination.
+
 - Statement of record: Erdos708.cover_six, in Challenge.lean.
 - Proof of that exact statement: Solution.lean.
 - Original frozen proof and the real-weight hinge:
